@@ -4,7 +4,7 @@ from gtts import gTTS
 from telegram import Update
 from telegram.ext import Application, MessageHandler, CommandHandler, ContextTypes, filters
 
-TOKEN = "8612764369:AAFWFAzU100LfbHXfFE2GC7eDkim5AgHT0M"
+TOKEN = os.getenv("TOKEN")
 # ---------------- MEMORY ----------------
 user_state = {}
 
